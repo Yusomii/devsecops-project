@@ -1,0 +1,18 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.tfstate.lock.info
+*.tfvars
+*.auto.tfvars
+
+# Go
+main
+*.exe
+vendor/
+
+# OS/IDE
+.DS_Store
+.vscode/
+awscliv2.zip
+aws/
